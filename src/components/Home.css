@@ -1,0 +1,45 @@
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f7fa;
+}
+
+.home-card {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  border-radius: 10px;
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.home-card h1 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.home-card p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.apply-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.apply-btn:hover {
+  background-color: #0056b3;
+}
